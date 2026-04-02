@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>acaderma投品综合报告</title>
+  <style>
+    :root {
+      --page-bg: #fffaf6;
+      --paper-bg: #fffdf9;
+      --ink-main: #2f2a28;
+      --ink-subtle: #6e6661;
+      --line-soft: rgba(134, 114, 103, 0.16);
+      --accent-rose: #d89cab;
+      --accent-gold: #c4a56a;
+      --shadow-soft: 0 18px 50px rgba(120, 96, 83, 0.08);
+      --radius-lg: 28px;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(216, 156, 171, 0.13), transparent 30%),
+        radial-gradient(circle at top right, rgba(196, 165, 106, 0.10), transparent 28%),
+        var(--page-bg);
+      color: var(--ink-main);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      width: min(100%, 860px);
+      margin: 0 auto;
+      padding: 56px 24px 120px;
+    }
+    .article-wrap {
+      position: relative;
+      background: var(--paper-bg);
+      border-radius: var(--radius-lg);
+      padding: 40px 34px;
+      border: 1px solid rgba(134, 114, 103, 0.08);
+      box-shadow: 0 24px 60px rgba(120, 96, 83, 0.06);
+      overflow: hidden;
+    }
+    .article-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto auto 0;
+      width: 100%;
+      height: 10px;
+      background: linear-gradient(90deg, rgba(216, 156, 171, 0.68), rgba(196, 165, 106, 0.42));
+      opacity: 0.9;
+    }
+    .article-wrap > :first-child {
+      margin-top: 0;
+    }
+    h1, h2, h3 {
+      font-family: "Iowan Old Style", "Palatino Linotype", "Songti SC", "Noto Serif SC", serif;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: #241f1d;
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.12;
+    }
+    h1 + p {
+      margin-top: 0;
+      color: var(--ink-subtle);
+      font-size: 16px;
+    }
+    h2 {
+      margin-top: 40px;
+      margin-bottom: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line-soft);
+      font-size: 25px;
+    }
+    h3 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    p,
+    li {
+      font-size: 15px;
+      color: var(--ink-main);
+      overflow-wrap: anywhere;
+    }
+    p {
+      margin: 12px 0;
+    }
+    ol,
+    ul {
+      padding-left: 24px;
+      margin: 14px 0;
+    }
+    li {
+      margin: 6px 0;
+    }
+    ul ul,
+    ul ol,
+    ol ul,
+    ol ol {
+      margin-top: 8px;
+      margin-bottom: 8px;
+      padding-left: 28px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 14px;
+      background: #fffdfa;
+    }
+    th,
+    td {
+      border: 1px solid var(--line-soft);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: rgba(196, 165, 106, 0.08);
+    }
+    blockquote {
+      margin: 20px 0;
+      padding: 6px 0 6px 18px;
+      border-left: 2px solid var(--accent-rose);
+      color: var(--ink-main);
+      background: transparent;
+    }
+    code {
+      background: rgba(196, 165, 106, 0.10);
+      padding: 2px 6px;
+      border-radius: 8px;
+    }
+    a {
+      color: #0f7c82;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(15, 124, 130, 0.26);
+    }
+    a:hover {
+      color: #0a5d62;
+      border-bottom-color: rgba(10, 93, 98, 0.42);
+    }
+    .citation-ref {
+      font-weight: 500;
+    }
+    .source-anchor {
+      display: block;
+      position: relative;
+      top: -104px;
+      visibility: hidden;
+      height: 0;
+    }
+    pre {
+      background: #f8f1e8;
+      padding: 16px;
+      border-radius: 16px;
+      overflow-x: auto;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line-soft);
+      margin: 24px 0;
+    }
+    @media (max-width: 720px) {
+      .page {
+        padding: 32px 16px 72px;
+      }
+      .article-wrap {
+        padding: 28px 20px;
+      }
+      h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="article-wrap">
+      <h1>acaderma投品综合报告</h1>
+<ul>
+<li>生成时间: 2026-04-01 20:14:27</li>
+<li>模式: score_and_wbefa</li>
+<li>商品数: 1</li>
+</ul>
+<h2>绿洲润护精华露 2.0</h2>
+<h3>评分结果</h3>
+<ul>
+<li>预评分总分: 62.5</li>
+<li>证据完整度: 0.84</li>
+<li>推荐动作: 可进入后续评审与内容提炼，适合主打敏感肌修护、抗炎御老和屏障强化；如果要进一步强推进，建议补充可核验的临床/专利原件。</li>
+<li>准入依据:<ul>
+<li>官网与本地全成分图都能提供完整 INCI，信息透明度较高。<a class="citation-ref" href="#source-s10">[S10]</a><a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s36">[S36]</a></li>
+<li>官网披露 28 天临床可显著降低 redness、sensitivity 和 TEWL，并有 30 人 patch test 0 阳性。<a class="citation-ref" href="#source-s11">[S11]</a><a class="citation-ref" href="#source-s12">[S12]</a><a class="citation-ref" href="#source-s21">[S21]</a><a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a></li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>得分</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>安全</td>
+<td>8.2</td>
+<td>完整 INCI、fragrance-free/vegan 等纯净配方表达，以及 30 人 patch test 0 阳性和 100% mild &amp; non-irritating 反馈，使安全维度能拿到高分；但本地原始测试报告未机读，仍保留少量谨慎。<a class="citation-ref" href="#source-s12">[S12]</a><a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a><a class="citation-ref" href="#source-s36">[S36]</a></td>
+</tr>
+<tr>
+<td>成分</td>
+<td>18.5</td>
+<td>Seh-Haw EX® 这条独家成分线足够有辨识度，再加上小花风车子沙漠植物故事、四维抗炎矩阵和一整套配伍逻辑，使成分维度具备明显的内容壁垒；但品牌专利与技术仍以品牌叙事为主，故不冲顶。<a class="citation-ref" href="#source-s08">[S08]</a><a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s27">[S27]</a><a class="citation-ref" href="#source-s28">[S28]</a><a class="citation-ref" href="#source-s29">[S29]</a><a class="citation-ref" href="#source-s30">[S30]</a><a class="citation-ref" href="#source-s31">[S31]</a><a class="citation-ref" href="#source-s32">[S32]</a><a class="citation-ref" href="#source-s33">[S33]</a><a class="citation-ref" href="#source-s34">[S34]</a></td>
+</tr>
+<tr>
+<td>配方</td>
+<td>8.6</td>
+<td>从独家抗炎活性到积雪草、橄榄叶、β-葡聚糖、甘露糖、透明质酸、B5 等修护保湿成分的复配逻辑比较完整，成分功能与产品定位高度一致，属于配伍较成熟的修护型精华。<a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s27">[S27]</a><a class="citation-ref" href="#source-s28">[S28]</a><a class="citation-ref" href="#source-s29">[S29]</a><a class="citation-ref" href="#source-s30">[S30]</a><a class="citation-ref" href="#source-s31">[S31]</a><a class="citation-ref" href="#source-s32">[S32]</a><a class="citation-ref" href="#source-s34">[S34]</a><a class="citation-ref" href="#source-s36">[S36]</a></td>
+</tr>
+<tr>
+<td>即时效果</td>
+<td>6.5</td>
+<td>官网给出的临床摘要方向很对，覆盖 redness、sensitivity、TEWL 和 hydration，也有 100% 受试者反馈；但缺完整原始报告正文可核验，因此即时效果维度给到保守中高分。<a class="citation-ref" href="#source-s11">[S11]</a><a class="citation-ref" href="#source-s21">[S21]</a><a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a><a class="citation-ref" href="#source-s24">[S24]</a></td>
+</tr>
+<tr>
+<td>品牌血统</td>
+<td>18.0</td>
+<td>Acaderma 的品牌血统比较强，学术创始团队清楚，Sephora Accelerate 经历也让品牌更容易被理解为“科研转化型护肤品牌”；这一维度是本产品的重要支撑项。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+<tr>
+<td>包装减负</td>
+<td>2.7</td>
+<td>包装减负不是这款产品的最强项，但品牌关于 sustainable packaging 的叙述能提供一些环保加分，常规精华使用也具有较好的场景适配。<a class="citation-ref" href="#source-s13">[S13]</a><a class="citation-ref" href="#source-s25">[S25]</a><a class="citation-ref" href="#source-s26">[S26]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+</tbody>
+</table>
+<h5>子评分明细</h5>
+<h6>安全（8.2 / 10）</h6>
+<ul>
+<li>维度说明: 完整 INCI、fragrance-free/vegan 等纯净配方表达，以及 30 人 patch test 0 阳性和 100% mild &amp; non-irritating 反馈，使安全维度能拿到高分；但本地原始测试报告未机读，仍保留少量谨慎。<a class="citation-ref" href="#source-s12">[S12]</a><a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a><a class="citation-ref" href="#source-s36">[S36]</a></li>
+<li>证据:<ul>
+<li>官网与本地全成分图共同确认了完整 INCI，且配方以保湿舒缓活性物为主。<a class="citation-ref" href="#source-s10">[S10]</a><a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s36">[S36]</a></li>
+<li>官网披露 30 人斑贴测试 0 positive case，且 100% 受试者认为 mild and non-irritating。<a class="citation-ref" href="#source-s12">[S12]</a><a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a></li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>子项</th>
+<th>得分</th>
+<th>满分</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>配方体系安全度</td>
+<td>2.9</td>
+<td>4.0</td>
+<td>完整透明，刺激风险较低。<a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s36">[S36]</a></td>
+</tr>
+<tr>
+<td>可用斑贴测试</td>
+<td>3.0</td>
+<td>3.0</td>
+<td>按规则固定 3 分。<a class="citation-ref" href="#source-s01">[S01]</a></td>
+</tr>
+<tr>
+<td>特殊人群适配</td>
+<td>2.3</td>
+<td>3.0</td>
+<td>敏感肌定位清楚，边界较好。<a class="citation-ref" href="#source-s12">[S12]</a><a class="citation-ref" href="#source-s13">[S13]</a><a class="citation-ref" href="#source-s21">[S21]</a><a class="citation-ref" href="#source-s22">[S22]</a></td>
+</tr>
+</tbody>
+</table>
+<h6>成分（18.5 / 25）</h6>
+<ul>
+<li>维度说明: Seh-Haw EX® 这条独家成分线足够有辨识度，再加上小花风车子沙漠植物故事、四维抗炎矩阵和一整套配伍逻辑，使成分维度具备明显的内容壁垒；但品牌专利与技术仍以品牌叙事为主，故不冲顶。<a class="citation-ref" href="#source-s08">[S08]</a><a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s27">[S27]</a><a class="citation-ref" href="#source-s28">[S28]</a><a class="citation-ref" href="#source-s29">[S29]</a><a class="citation-ref" href="#source-s30">[S30]</a><a class="citation-ref" href="#source-s31">[S31]</a><a class="citation-ref" href="#source-s32">[S32]</a><a class="citation-ref" href="#source-s33">[S33]</a><a class="citation-ref" href="#source-s34">[S34]</a></li>
+<li>证据:<ul>
+<li>Seh-Haw EX® 是品牌最清晰的专属核心成分，也是产品故事的中心。<a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s27">[S27]</a><a class="citation-ref" href="#source-s33">[S33]</a><a class="citation-ref" href="#source-s34">[S34]</a></li>
+<li>产品围绕 anti-inflammaging、屏障修护、舒缓退红和微生态平衡构建了较完整的抗炎矩阵。<a class="citation-ref" href="#source-s08">[S08]</a><a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s29">[S29]</a><a class="citation-ref" href="#source-s30">[S30]</a><a class="citation-ref" href="#source-s31">[S31]</a><a class="citation-ref" href="#source-s32">[S32]</a><a class="citation-ref" href="#source-s34">[S34]</a></li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>子项</th>
+<th>得分</th>
+<th>满分</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>独家 / 专属壁垒</td>
+<td>9.5</td>
+<td>12.0</td>
+<td>专属植物活性很鲜明。<a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s27">[S27]</a><a class="citation-ref" href="#source-s33">[S33]</a><a class="citation-ref" href="#source-s34">[S34]</a></td>
+</tr>
+<tr>
+<td>专利与技术加成</td>
+<td>4.0</td>
+<td>8.0</td>
+<td>有专利叙事，缺专利号。<a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+<tr>
+<td>成分概念与故事质量</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>故事完整且易传播。<a class="citation-ref" href="#source-s08">[S08]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s18">[S18]</a><a class="citation-ref" href="#source-s33">[S33]</a><a class="citation-ref" href="#source-s34">[S34]</a></td>
+</tr>
+</tbody>
+</table>
+<h6>配方（8.6 / 20）</h6>
+<ul>
+<li>维度说明: 从独家抗炎活性到积雪草、橄榄叶、β-葡聚糖、甘露糖、透明质酸、B5 等修护保湿成分的复配逻辑比较完整，成分功能与产品定位高度一致，属于配伍较成熟的修护型精华。<a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s27">[S27]</a><a class="citation-ref" href="#source-s28">[S28]</a><a class="citation-ref" href="#source-s29">[S29]</a><a class="citation-ref" href="#source-s30">[S30]</a><a class="citation-ref" href="#source-s31">[S31]</a><a class="citation-ref" href="#source-s32">[S32]</a><a class="citation-ref" href="#source-s34">[S34]</a><a class="citation-ref" href="#source-s36">[S36]</a></li>
+<li>证据:<ul>
+<li>产品故事中的小花风车子、积雪草、仙人掌、β-葡聚糖和甘露糖，在完整配方中都有对应支撑。<a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s16">[S16]</a><a class="citation-ref" href="#source-s27">[S27]</a><a class="citation-ref" href="#source-s28">[S28]</a><a class="citation-ref" href="#source-s29">[S29]</a><a class="citation-ref" href="#source-s30">[S30]</a><a class="citation-ref" href="#source-s31">[S31]</a><a class="citation-ref" href="#source-s32">[S32]</a><a class="citation-ref" href="#source-s36">[S36]</a></li>
+<li>修护、抗炎、保湿和耐受提升的逻辑链比较顺，符合屏障修护型精华的成熟配伍思路。<a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s34">[S34]</a></li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>子项</th>
+<th>得分</th>
+<th>满分</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>功效体系成立度</td>
+<td>4.6</td>
+<td>5.0</td>
+<td>抗炎修护链路很顺。<a class="citation-ref" href="#source-s09">[S09]</a><a class="citation-ref" href="#source-s17">[S17]</a><a class="citation-ref" href="#source-s34">[S34]</a><a class="citation-ref" href="#source-s36">[S36]</a></td>
+</tr>
+<tr>
+<td>肤感与交互体验</td>
+<td>0.0</td>
+<td>10.0</td>
+<td>按规则固定 0 分。<a class="citation-ref" href="#source-s02">[S02]</a></td>
+</tr>
+<tr>
+<td>研发与配方背书</td>
+<td>4.0</td>
+<td>5.0</td>
+<td>学术创始团队背书较强。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a><a class="citation-ref" href="#source-s34">[S34]</a></td>
+</tr>
+</tbody>
+</table>
+<h6>即时效果（6.5 / 20）</h6>
+<ul>
+<li>维度说明: 官网给出的临床摘要方向很对，覆盖 redness、sensitivity、TEWL 和 hydration，也有 100% 受试者反馈；但缺完整原始报告正文可核验，因此即时效果维度给到保守中高分。<a class="citation-ref" href="#source-s11">[S11]</a><a class="citation-ref" href="#source-s21">[S21]</a><a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a><a class="citation-ref" href="#source-s24">[S24]</a></li>
+<li>证据:<ul>
+<li>28 天临床摘要显示产品对 redness、sensitivity 和 TEWL 有统计学改善。<a class="citation-ref" href="#source-s11">[S11]</a><a class="citation-ref" href="#source-s21">[S21]</a></li>
+<li>100% hydration 提升和 100% mild/non-irritating 属于较好的辅助使用感反馈。<a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a><a class="citation-ref" href="#source-s24">[S24]</a></li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>子项</th>
+<th>得分</th>
+<th>满分</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第三方功效报告</td>
+<td>6.5</td>
+<td>8.0</td>
+<td>有临床摘要，缺原始正文。<a class="citation-ref" href="#source-s11">[S11]</a><a class="citation-ref" href="#source-s21">[S21]</a><a class="citation-ref" href="#source-s22">[S22]</a><a class="citation-ref" href="#source-s23">[S23]</a></td>
+</tr>
+<tr>
+<td>玫瑰内部实测</td>
+<td>0.0</td>
+<td>6.0</td>
+<td>按规则固定 0 分。<a class="citation-ref" href="#source-s03">[S03]</a></td>
+</tr>
+<tr>
+<td>超蕙测 / 用户反馈</td>
+<td>0.0</td>
+<td>6.0</td>
+<td>按规则固定 0 分。<a class="citation-ref" href="#source-s04">[S04]</a></td>
+</tr>
+</tbody>
+</table>
+<h6>品牌血统（18.0 / 20）</h6>
+<ul>
+<li>维度说明: Acaderma 的品牌血统比较强，学术创始团队清楚，Sephora Accelerate 经历也让品牌更容易被理解为“科研转化型护肤品牌”；这一维度是本产品的重要支撑项。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a></li>
+<li>证据:<ul>
+<li>James Simon 与 Shuting Hu 的学术履历，为品牌科学定位提供了很强支撑。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a></li>
+<li>Sephora Accelerate 背景和品牌对 patented bioactives 的持续强调，强化了品牌专业心智。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a></li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>子项</th>
+<th>得分</th>
+<th>满分</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>血统真实性</td>
+<td>3.0</td>
+<td>3.0</td>
+<td>学院派血统很清楚。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+<tr>
+<td>创始人与品类适配</td>
+<td>7.0</td>
+<td>8.0</td>
+<td>创始人和产品方向高度匹配。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+<tr>
+<td>权威性与专业背书</td>
+<td>4.5</td>
+<td>5.0</td>
+<td>学术与丝芙兰背书强。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s19">[S19]</a><a class="citation-ref" href="#source-s20">[S20]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+<tr>
+<td>时间沉淀</td>
+<td>3.5</td>
+<td>4.0</td>
+<td>科研积累长，品牌沉淀尚可。<a class="citation-ref" href="#source-s14">[S14]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+</tbody>
+</table>
+<h6>包装减负（2.7 / 5）</h6>
+<ul>
+<li>维度说明: 包装减负不是这款产品的最强项，但品牌关于 sustainable packaging 的叙述能提供一些环保加分，常规精华使用也具有较好的场景适配。<a class="citation-ref" href="#source-s13">[S13]</a><a class="citation-ref" href="#source-s25">[S25]</a><a class="citation-ref" href="#source-s26">[S26]</a><a class="citation-ref" href="#source-s33">[S33]</a></li>
+<li>证据:<ul>
+<li>品牌明确强调后续产品开发使用环保可持续包材。<a class="citation-ref" href="#source-s25">[S25]</a><a class="citation-ref" href="#source-s26">[S26]</a><a class="citation-ref" href="#source-s33">[S33]</a></li>
+<li>作为修护精华，使用场景广泛，适合日常早晚打底。<a class="citation-ref" href="#source-s13">[S13]</a><a class="citation-ref" href="#source-s34">[S34]</a></li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>子项</th>
+<th>得分</th>
+<th>满分</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>审美与品牌感</td>
+<td>0.0</td>
+<td>1.0</td>
+<td>按规则固定 0 分。<a class="citation-ref" href="#source-s05">[S05]</a></td>
+</tr>
+<tr>
+<td>易用性</td>
+<td>1.4</td>
+<td>2.0</td>
+<td>常规精华，使用门槛低。<a class="citation-ref" href="#source-s13">[S13]</a><a class="citation-ref" href="#source-s34">[S34]</a></td>
+</tr>
+<tr>
+<td>多场景适配</td>
+<td>0.8</td>
+<td>1.0</td>
+<td>敏感、泛红、打底场景都适合。<a class="citation-ref" href="#source-s13">[S13]</a><a class="citation-ref" href="#source-s34">[S34]</a></td>
+</tr>
+<tr>
+<td>环保与减负</td>
+<td>0.5</td>
+<td>1.0</td>
+<td>有环保叙事，但细节一般。<a class="citation-ref" href="#source-s25">[S25]</a><a class="citation-ref" href="#source-s26">[S26]</a><a class="citation-ref" href="#source-s33">[S33]</a></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>待补证据: 更完整的第三方临床报告正文与方法学原件；斑贴测试扫描原件的机读文本或结论页；Seh-Haw EX® 对应专利号或更完整专利文本</li>
+<li>结论: 预评分总分为62.5分。成分、品牌血统表现相对较强，可进入下一步评审。</li>
+</ul>
+<h5>引用源索引</h5>
+<ul>
+<li><span id="source-s01" class="source-anchor"></span>[S01] 评分规则：可用斑贴测试固定 3 分 | 说明：safety.patch_test 固定为 3 分。</li>
+<li><span id="source-s02" class="source-anchor"></span>[S02] 评分规则：肤感与交互体验固定 0 分 | 说明：formula.sensory_experience 固定为 0 分。</li>
+<li><span id="source-s03" class="source-anchor"></span>[S03] 评分规则：玫瑰内部实测固定 0 分 | 说明：instant_effect.internal_test 固定为 0 分。</li>
+<li><span id="source-s04" class="source-anchor"></span>[S04] 评分规则：超蕙测/用户反馈固定 0 分 | 说明：instant_effect.user_feedback 固定为 0 分。</li>
+<li><span id="source-s05" class="source-anchor"></span>[S05] 评分规则：审美与品牌感固定 0 分 | 说明：packaging_burden.aesthetic 固定为 0 分。</li>
+<li><span id="source-s06" class="source-anchor"></span>[S06] Excel 文件：商品台账 | 字段：产品中文名 | 摘录：绿洲润护精华露 2.0</li>
+<li><span id="source-s07" class="source-anchor"></span>[S07] Excel 文件：商品台账 | 字段：产品英文名 | 摘录：The Oasis Barrier Booster Serum</li>
+<li><span id="source-s08" class="source-anchor"></span>[S08] Excel 文件：商品台账 | 字段：一句话卖点 | 摘录：四维抗炎，修护御老；帮助舒缓退红、重建健康屏障</li>
+<li><span id="source-s09" class="source-anchor"></span>[S09] Excel 文件：商品台账 | 字段：核心成分摘要 | 摘录：Seh-Haw EX® 小花风车子提取物、仙人掌提取物、油橄榄叶提取物、积雪草提取物、β-葡聚糖、甘露糖、B5</li>
+<li><span id="source-s10" class="source-anchor"></span>[S10] Excel 文件：商品台账 | 字段：完整配方来源 | 摘录：官网 full ingredient list + 本地全成分图</li>
+<li><span id="source-s11" class="source-anchor"></span>[S11] Excel 文件：商品台账 | 字段：临床证据 | 摘录：官网披露 28 天临床可显著降低 redness、sensitivity 和 TEWL；扫描版功效测试报告作为原件佐证但当前无法机读。</li>
+<li><span id="source-s12" class="source-anchor"></span>[S12] Excel 文件：商品台账 | 字段：安全证据 | 摘录：官网披露 30 人 Human Skin Patch Test 0 positive case；本地斑贴报告为原件佐证但当前无法机读。</li>
+<li><span id="source-s13" class="source-anchor"></span>[S13] Excel 文件：商品台账 | 字段：适用人群 | 摘录：Sensitive, Dry, Normal, Oily, Combination；本地资料补充敏感肌、孕妇、医美后可用。</li>
+<li><span id="source-s14" class="source-anchor"></span>[S14] Excel 文件：商品台账 | 字段：品牌与科研背景 | 摘录：James Simon + Shuting Hu 学术创始团队；Sephora Accelerate 孵化；patented bioactives。</li>
+<li><span id="source-s15" class="source-anchor"></span>[S15] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网页面标题 | 摘录：Oasis Barrier Booster Serum | Anti-Inflammaging Longevity</li>
+<li><span id="source-s16" class="source-anchor"></span>[S16] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网完整 INCI | 摘录：Aqua (Water), Propanediol, Butylene Glycol, Glycerin, Panthenol, Mannose, Olea Europaea (Olive) Leaf Extract, Combretum Micranthum Leaf Extract, 1,2-Hexanediol, Xylitylglucoside,…</li>
+<li><span id="source-s17" class="source-anchor"></span>[S17] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网成分故事 | 摘录：官网将产品定义为 anti-inflammaging &amp; soothing serum，核心是 Seh-Haw EX®（来源于 kinkeliba / 小花风车子），并与 Cactus、Olive leaf、Centella Asiatica、beta-glucans、Mannose 组合来降低炎症、修复屏障、减退泛红和延缓 skin aging。</li>
+<li><span id="source-s18" class="source-anchor"></span>[S18] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网页面摘录 | 摘录：This anti-inflammaging &amp; soothing serum features Seh-Haw EX®, a ground-breaking concentrate derived from kinkeliba. Clinical studies show it significantly reduced redness, sensiti…</li>
+<li><span id="source-s19" class="source-anchor"></span>[S19] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网专利/技术证据 | 摘录：官网首页称品牌以 patented bioactives 为核心。</li>
+<li><span id="source-s20" class="source-anchor"></span>[S20] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网专利/技术证据 | 摘录：官网产品页写明产品由 Seh-Haw EX® 驱动。</li>
+<li><span id="source-s21" class="source-anchor"></span>[S21] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网临床摘要 | 摘录：Clinical studies show The Oasis Barrier Booster Serum significantly reduced redness, sensitivity and TEWL on sensitive skin after 28 days treatment compared with untreated group.</li>
+<li><span id="source-s22" class="source-anchor"></span>[S22] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网临床摘要 | 摘录：100% subjects agreed the product increased the skin hydration level.</li>
+<li><span id="source-s23" class="source-anchor"></span>[S23] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网临床摘要 | 摘录：100% subjects felt the formula mild and non-irritating.</li>
+<li><span id="source-s24" class="source-anchor"></span>[S24] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网用户试验摘要 | 摘录：100% subjects were satisfied with the efficacy and would recommend this product to others.</li>
+<li><span id="source-s25" class="source-anchor"></span>[S25] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网包装环保说明 | 摘录：官网 about 页面强调后续产品开发仅选用环保可持续包材。</li>
+<li><span id="source-s26" class="source-anchor"></span>[S26] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网包装环保说明 | 摘录：品牌资料强调 sustainable packaging。</li>
+<li><span id="source-s27" class="source-anchor"></span>[S27] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网核心成分 | 摘录：Seh-Haw EX® / Kinkeliba Tea Extract - 品牌专属核心成分，主打 anti-inflammation、repair barrier、combat inflammation-induced collagen and elastin loss。</li>
+<li><span id="source-s28" class="source-anchor"></span>[S28] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网核心成分 | 摘录：Centella Asiatica - 官网列为 anti-inflammation 活性物。</li>
+<li><span id="source-s29" class="source-anchor"></span>[S29] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网核心成分 | 摘录：Olive Leaf - 官网列为 anti-inflammation 活性物。</li>
+<li><span id="source-s30" class="source-anchor"></span>[S30] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网核心成分 | 摘录：Beta-Glucan M - 官网列为 anti-inflammation、protective 活性物。</li>
+<li><span id="source-s31" class="source-anchor"></span>[S31] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网核心成分 | 摘录：Mannose - 官网列为 skin microbiota balance 活性物。</li>
+<li><span id="source-s32" class="source-anchor"></span>[S32] 网页：https://acaderma.com/products/the-oasis-barrier-booster-serum | 字段：官网核心成分 | 摘录：Cactus - 官网列为 soothing 活性物。</li>
+<li><span id="source-s33" class="source-anchor"></span>[S33] 附件文件：Acaderma品牌介绍.pdf | 原文件：/Users/maxine/Desktop/重点品资料/Acaderma/Acaderma品牌介绍.pdf | 摘录：# Acaderma品牌介绍.pdf - 类型: pdf - 抽取质量: page_count=39; text_pages=39; ocr_pages=0; scanned_pages=0; table_count=13; text_chars=13503 [PDF pages=39] ## Page 1 Skin Knowledge Is Skin P…</li>
+<li><span id="source-s34" class="source-anchor"></span>[S34] 附件文件：Acaderma绿洲润护精华露产品介绍(1).pdf | 原文件：/Users/maxine/Desktop/重点品资料/Acaderma/Acaderma绿洲润护精华露产品介绍(1).pdf | 摘录：# Acaderma绿洲润护精华露产品介绍(1).pdf - 类型: pdf - 抽取质量: page_count=24; text_pages=24; ocr_pages=0; scanned_pages=0; table_count=15; text_chars=7583 [PDF pages=24] ## Page 1 绿洲润护精华露 2.0 The…</li>
+<li><span id="source-s35" class="source-anchor"></span>[S35] 附件文件：绿洲精华-斑贴测试报告-新（2022110762001） (2).pdf | 原文件：/Users/maxine/Desktop/重点品资料/Acaderma/绿洲精华-斑贴测试报告-新（2022110762001） (2).pdf | 摘录：# 绿洲精华-斑贴测试报告-新（2022110762001） (2).pdf - 类型: pdf - 抽取质量: page_count=4; text_pages=0; ocr_pages=0; scanned_pages=4; table_count=0; text_chars=0 - Warning: PDF OCR yielded no text o…</li>
+<li><span id="source-s36" class="source-anchor"></span>[S36] 附件文件：绿洲精华全成分表.png | 原文件：/Users/maxine/Desktop/重点品资料/Acaderma/绿洲精华全成分表.png | 摘录：# 绿洲精华全成分表.png - 类型: png - 抽取质量: text_chars=0 - Warning: Image OCR yielded no text [IMAGE name=绿洲精华全成分表.png]</li>
+<li><span id="source-s37" class="source-anchor"></span>[S37] 附件文件：绿洲精华- 功效测试报告-面部舒缓 (2).pdf | 原文件：/Users/maxine/Desktop/重点品资料/Acaderma/绿洲精华- 功效测试报告-面部舒缓 (2).pdf | 摘录：# 绿洲精华- 功效测试报告-面部舒缓 (2).pdf - 类型: pdf - 抽取质量: page_count=17; text_pages=0; ocr_pages=0; scanned_pages=17; table_count=0; text_chars=0 - Warning: PDF OCR yielded no text on page 1…</li>
+</ul>
+<h3>WBEFA 结果</h3>
+<h4>一、产品总判断</h4>
+<p>Acaderma 绿洲润护精华露 2.0 是一款“学术创始人背景 + 独家植物活性 + 敏感肌修护”三者结合得比较完整的产品。它最值得看的不是普通舒缓精华逻辑，而是 anti-inflammaging 这条更高一级的内容路径。对玫瑰来说，它已经不是单纯观察样，而是可以进入推荐讨论池的修护型精华。</p>
+<ul>
+<li>推荐等级: 可推荐</li>
+<li>定位一句话: 一款以学术创始人和独家抗炎活性为支点的 anti-inflammaging 修护精华，已经具备可推荐讨论价值。</li>
+</ul>
+<h4>二、W｜Why</h4>
+<h5>1. 玫瑰为什么值得推荐</h5>
+<ul>
+<li>敏感、泛红、屏障修护是稳定高需求赛道，而 anti-inflammaging 给了它更强的内容升级空间。</li>
+<li>学术型创始人和完整 INCI、patch test 等证据，让这类精华更容易建立信任。</li>
+<li>既可以讲敏感修护，也可以讲“抗炎御老”，适合多层次内容表达。</li>
+</ul>
+<h5>2. 为什么是这个品牌</h5>
+<ul>
+<li>罗格斯大学教授 + IFSCC 获奖科学家共同创立，这类品牌背景在修护精华里非常有辨识度。</li>
+<li>Sephora Accelerate 也为品牌提供了额外的渠道与行业信号。</li>
+</ul>
+<h5>3. 为什么是这个产品</h5>
+<ul>
+<li>独家 Seh-Haw EX® 和四维抗炎矩阵，让它比普通积雪草修护精华更有自己的内容语言。</li>
+<li>产品定位清晰，敏感、泛红、屏障损伤、酸/A 醇后护理等场景都能接住。</li>
+<li>完整 INCI 和官网临床摘要，使产品不仅好讲，也相对好证。</li>
+</ul>
+<h4>三、B｜Benefit</h4>
+<h5>1. 适合的用户</h5>
+<ul>
+<li>敏感、泛红、干燥、屏障受损人群。</li>
+<li>经常使用酸类、A 醇或做项目后需要稳肤修护的人群。</li>
+<li>既关心皮肤舒缓，也关心长期老化管理的用户。</li>
+</ul>
+<h5>2. 解决的痛点</h5>
+<ul>
+<li>很多修护精华只能保湿舒缓，缺少更高级别的内容差异。</li>
+<li>高活性抗老精华容易刺激，敏感肌和不稳定肌很难建立长期耐受。</li>
+<li>消费者越来越想听懂“为什么老化和炎症有关”，但市场上真正讲清楚的不多。</li>
+</ul>
+<h5>3. 对应的使用场景</h5>
+<ul>
+<li>日常早晚作为修护打底精华。</li>
+<li>酸类、A 醇或项目护理后的稳肤阶段。</li>
+<li>换季、泛红、爆皮、耐受下降时的修护救援。</li>
+</ul>
+<h4>四、E｜Evidence</h4>
+<ul>
+<li>证据强度: 中</li>
+<li>总体判断: 完整 INCI、官网 28 天临床摘要、30 人 patch test 0 阳性和创始人学术背景，让这款产品具备不错的中等强度证据；但更强的专利和完整报告原件还未完全公开，因此还不到完全无边界的强证据水平。</li>
+</ul>
+<h5>强证据</h5>
+<ul>
+<li>完整 INCI 已公开，配方透明度较高。</li>
+<li>官网临床摘要支持 redness、sensitivity 和 TEWL 改善，且有 30 人 patch test 0 阳性。</li>
+</ul>
+<h5>中证据</h5>
+<ul>
+<li>Seh-Haw EX® 和 anti-inflammaging 叙事形成了比较清晰的品牌专属故事。</li>
+<li>James Simon 和 Shuting Hu 的学术背景，为产品建立了较强的研发可信度。</li>
+</ul>
+<h5>弱证据</h5>
+<ul>
+<li>更完整的临床原件和专利公开资料仍不足。</li>
+<li>关于更深层机理的论述，仍有一部分停留在品牌研究叙事层。</li>
+</ul>
+<h4>五、F｜Feature</h4>
+<h5>1. 产品特性</h5>
+<ul>
+<li>舒缓修护抗炎精华。</li>
+<li>面向敏感、泛红、屏障受损和耐受下降人群。</li>
+<li>日常可高频使用，定位偏修护底座型精华。</li>
+</ul>
+<h5>2. 独家成分 / 技术</h5>
+<ul>
+<li>独家植物活性 Seh-Haw EX®。</li>
+<li>四维抗炎矩阵。</li>
+<li>积雪草、橄榄叶、β-葡聚糖、甘露糖、仙人掌等多通路修护体系。</li>
+</ul>
+<h5>3. 信任背书</h5>
+<ul>
+<li>完整 INCI。</li>
+<li>官网 28 天临床摘要。</li>
+<li>30 人 patch test 0 阳性。</li>
+<li>学术创始人背景与 Sephora Accelerate。</li>
+</ul>
+<h5>4. 品牌背景</h5>
+<ul>
+<li>Acaderma 把学院派科研、植物药化学和 longevity 概念结合起来。</li>
+<li>品牌核心不是快消型修护，而是“科研型修护精华”路线。</li>
+</ul>
+<h4>六、A｜Advantage</h4>
+<h5>1. 修护不止于舒缓</h5>
+<ul>
+<li>记忆点: 它不是一支普通舒缓精华，而是一支带 anti-inflammaging 内容升级空间的修护精华。</li>
+<li>解释: 这让它在修护品类里不只是“好用”，而是有机会形成更高端、更前沿的品牌语言。</li>
+<li>适合玫瑰怎么讲: 适合讲“抗炎御老型屏障修护”，而不只是“敏感肌可用”。</li>
+</ul>
+<h5>2. 学术背景是真加分项</h5>
+<ul>
+<li>记忆点: James Simon 和 Shuting Hu 的背景，让这款产品更容易让人相信它不是纯营销概念。</li>
+<li>解释: 在修护赛道里，真正有科研创始人背书的产品并不多，这会显著提高信任上限。</li>
+<li>适合玫瑰怎么讲: 创始人故事可以作为第一内容入口，再落回 Seh-Haw EX® 和抗炎矩阵。</li>
+</ul>
+<h5>3. 适配人群广</h5>
+<ul>
+<li>记忆点: 从泛红、爆皮到酸/A 醇后护理，它能覆盖的使用场景很多。</li>
+<li>解释: 这种“高频修护底座型产品”很适合进入长期复购型产品池。</li>
+<li>适合玫瑰怎么讲: 适合做“你可以一直放在手边的修护底座精华”定位。</li>
+</ul>
+<h4>七、判断边界</h4>
+<h5>1. 已知事实</h5>
+<ul>
+<li>完整 INCI 已补齐。</li>
+<li>有官网临床摘要与 patch test 摘要。</li>
+<li>创始人学术背景和 Sephora Accelerate 信号较明确。</li>
+</ul>
+<h5>2. 谨慎判断</h5>
+<ul>
+<li>这款产品已经具备可推荐潜力，但如果要强推仍需要更硬的专利与报告原件。</li>
+<li>它更适合被定义为“高信任修护底座”，而不是夸张型功效精华。</li>
+</ul>
+<h5>3. 当前无法判断</h5>
+<ul>
+<li>完整临床报告原件。</li>
+<li>公开可核验的专利号或技术文件。</li>
+</ul>
+<h5>4. 建议补充材料</h5>
+<ul>
+<li>28 天临床报告全文。</li>
+<li>patch test 原始报告。</li>
+<li>Seh-Haw EX® 专利号或技术白皮书。</li>
+</ul>
+<h4>八、风险与提醒</h4>
+<ul>
+<li>专利与完整报告原件仍建议继续补强。</li>
+<li>“孕妇可用”“医美后可用”这类边界型表述，后续沟通中仍应保守。</li>
+<li>anti-inflammaging 概念有传播优势，但需要避免把机理讲得过满。</li>
+</ul>
+    </article>
+  </main>
+</body>
+</html>
